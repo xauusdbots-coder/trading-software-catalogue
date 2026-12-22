@@ -1,0 +1,6 @@
+# Documentation only: ignore everything, then allow approved types.
+*
+!*/
+!.gitignore
+!*.md
+!assets/*.png
