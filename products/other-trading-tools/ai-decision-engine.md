@@ -1,0 +1,74 @@
+# XAUUSD BOTS AI Decision Engine
+
+`MT5` `MQL5` `Expert Advisor utility` `v1.00`
+
+An analysis-only assistant that combines multi-timeframe technicals with an external AI and news backend, then sends a reasoned market view to Telegram. It does not place trades.
+
+### Product Overview
+
+AI Decision Engine is an Expert Advisor utility for MetaTrader 5, classified as **AI-assisted market analysis**. It belongs to the [Trading Tools](README.md) section of the XAUUSD BOTS catalogue.
+
+### Strategy Classification
+
+| Field | Detail |
+|---|---|
+| Category | Trading Tools |
+| Type | AI-assisted market analysis |
+| Component | Expert Advisor utility |
+| Language | MQL5 |
+| Documented version | 1.00 |
+
+### Trading Concepts
+
+- AI-Assisted Analysis
+- Multi-Timeframe Analysis
+- Market News
+
+### Technical Architecture
+
+- **Event layer:** responds to terminal, account or timer events.
+- **Service layer:** carries out the monitoring, communication or management task.
+
+Standard MetaTrader 5 indicators in use: ATR, Moving averages, RSI, ADX.
+
+### Supported Platforms
+
+- MetaTrader 5 (MQL5)
+
+### Key Features
+
+- Cooldown or pause control
+- Telegram messaging
+- On-chart information panel
+
+### Intended Applications
+
+Supporting a MetaTrader 5 workflow with automation, monitoring or communication.
+
+Suited to:
+
+- Traders running several systems or accounts
+- Developers integrating MetaTrader 5 with other services
+
+### Development Notes
+
+- Messaging features need the user's own bot token or webhook.
+- Supplied as source code for self-directed study. Compile and test it in your own environment.
+
+### Access to Source Code
+
+**Interested in exploring the actual implementation?**
+
+The source code is not hosted on GitHub. The XAUUSD BOTS source-code collection is available to members of the private Discord community.
+
+**[Join the private Discord community](https://discord.gg/Qrby4Pda3N)**
+
+Website: [xauusdbots.com](https://xauusdbots.com/)
+
+Product page: [AI Decision Engine on xauusdbots.com](https://xauusdbots.com/product/xauusdbots-ai-decision-engine-v100-mt5-multi-timeframe-xauusd-analysis-ea-with-ai-backend-hook-and-telegram-reports-mql5-source-code)
+
+[Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
+
+---
+
+<sub>Trading foreign exchange, gold and CFDs on margin carries a high level of risk and may not suit every investor. This page is technical documentation, not financial advice, and makes no performance claim. Test any software on a demo account first.</sub>
