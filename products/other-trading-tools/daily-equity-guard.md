@@ -67,7 +67,6 @@ Product page: [Daily Equity Guard on xauusdbots.com](https://xauusdbots.com/prod
 
 ### Related Research
 
-- [Adaptive Straddle Guard](../expert-advisors-mt5/adaptive-straddle-guard.md)
 - [Hedge Recovery Prop Guard](../expert-advisors-mt5/hedge-recovery-prop-guard.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
