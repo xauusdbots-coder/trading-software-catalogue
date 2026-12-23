@@ -2,7 +2,7 @@
 
 | Category | Documented | Focus |
 |---|---:|---|
-| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 128 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
+| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 124 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
 | [ICT / SMC Strategies](products/ict-smc-strategies/README.md) | 53 | Liquidity, market structure, fair value gap and order block models for MetaTrader 5. |
 | [Indicators](products/indicators/README.md) | 7 | Chart indicators and on-chart information panels for MetaTrader 5. |
 | [Scripts](products/scripts/README.md) | 1 | Single-run MQL5 utilities. |
@@ -13,10 +13,6 @@
 - **[ABCD Deep Retracement](products/expert-advisors-mt5/abcd-deep-retracement.md)**: Trades the pullback of a completed swing leg using non-repainting ZigZag points, dividing each setup into three positions with staged targets.
 - **[ABCD Fib Failure Breakout](products/expert-advisors-mt5/abcd-fib-failure-breakout.md)**: Tracks a ZigZag A-B-C sequence and trades the breakout that follows when the expected Fibonacci reaction fails.
 - **[ABCD Retracement Flip](products/expert-advisors-mt5/abcd-retracement-flip.md)**: Enters on the retracement of a swing leg and includes a flip switch, so the same setup can be researched as a continuation or as a reversal.
-- **[Adaptive Spread Auto Calibrate](products/expert-advisors-mt5/adaptive-spread-auto-calibrate.md)**: Measures broker conditions and adjusts its own order spacing and spread limits, so the same engine can adapt across different trading accounts.
-- **[Adaptive Spread Live](products/expert-advisors-mt5/adaptive-spread-live.md)**: A pending-stop scalper that factors spread, commission and measured slippage into where it is willing to place an order.
-- **[Adaptive Spread Scalper](products/expert-advisors-mt5/adaptive-spread-scalper.md)**: Filters incoming ticks and scales its pending stop orders to the live spread, instead of relying on fixed distances.
-- **[Adaptive Straddle Guard](products/expert-advisors-mt5/adaptive-straddle-guard.md)**: Brackets price with a buy stop and a sell stop, cancels the opposite side after a fill, and applies layered account protection on top.
 - **[ATR ZigZag Breakout](products/expert-advisors-mt5/atr-zigzag-breakout.md)**: Uses volatility-scaled swings to define structure, then positions pending orders for a break of the most recently confirmed swing.
 - **[Auction Market Theory](products/expert-advisors-mt5/auction-market-theory.md)**: Separates balanced from imbalanced conditions, fading failed auctions in balance and following momentum when the market is out of balance.
 - **[BB Channel Pro](products/expert-advisors-mt5/bb-channel-pro.md)**: Looks for price stretched to the edge of its channel and manages the return with several independent exit filters.

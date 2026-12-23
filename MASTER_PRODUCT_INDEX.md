@@ -1,6 +1,6 @@
 # Master Product Index
 
-**208 documented products.** Jump to: [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z)
+**204 documented products.** Jump to: [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z)
 
 ## A
 
@@ -10,10 +10,6 @@
 | [ABCD Fib Failure Breakout](products/expert-advisors-mt5/abcd-fib-failure-breakout.md) | MT5 Expert Advisors | Fibonacci pattern failure |
 | [ABCD Fib Failure Indicator](products/indicators/abcd-fib-failure-indicator.md) | Indicators | Fibonacci pattern failure indicator |
 | [ABCD Retracement Flip](products/expert-advisors-mt5/abcd-retracement-flip.md) | MT5 Expert Advisors | Fibonacci retracement with direction switch |
-| [Adaptive Spread Auto Calibrate](products/expert-advisors-mt5/adaptive-spread-auto-calibrate.md) | MT5 Expert Advisors | Self-calibrating spread scalper |
-| [Adaptive Spread Live](products/expert-advisors-mt5/adaptive-spread-live.md) | MT5 Expert Advisors | Cost-aware pending order scalper |
-| [Adaptive Spread Scalper](products/expert-advisors-mt5/adaptive-spread-scalper.md) | MT5 Expert Advisors | Spread-adaptive scalper |
-| [Adaptive Straddle Guard](products/expert-advisors-mt5/adaptive-straddle-guard.md) | MT5 Expert Advisors | Volatility-adaptive straddle |
 | [AI Decision Engine](products/other-trading-tools/ai-decision-engine.md) | Trading Tools | AI-assisted market analysis |
 | [AI News Signal Engine](products/other-trading-tools/ai-news-signal-engine.md) | Trading Tools | News-aware signal analysis |
 | [ATR ZigZag Breakout](products/expert-advisors-mt5/atr-zigzag-breakout.md) | MT5 Expert Advisors | Volatility-based swing breakout |

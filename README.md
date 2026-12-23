@@ -9,7 +9,7 @@
 Each page explains what a system does, the ideas behind it and how it is structured. Pages are based on inspection of the real project files.
 
 ```text
-CATALOGUE   208 documented products
+CATALOGUE   204 documented products
 PLATFORM    MetaTrader 5 / MQL5
 MARKET      Gold (XAUUSD) focus, with selected multi-symbol systems
 SOURCE      Private. Not hosted in this repository
@@ -19,7 +19,7 @@ SOURCE      Private. Not hosted in this repository
 
 | Category | Documented | Focus |
 |---|---:|---|
-| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 128 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
+| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 124 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
 | [ICT / SMC Strategies](products/ict-smc-strategies/README.md) | 53 | Liquidity, market structure, fair value gap and order block models for MetaTrader 5. |
 | [Indicators](products/indicators/README.md) | 7 | Chart indicators and on-chart information panels for MetaTrader 5. |
 | [Scripts](products/scripts/README.md) | 1 | Single-run MQL5 utilities. |
@@ -33,7 +33,6 @@ SOURCE      Private. Not hosted in this repository
 | [CRT Protocol](products/ict-smc-strategies/crt-protocol.md) | Candle Range Theory |
 | [SMC Confluence Suite](products/ict-smc-strategies/smc-confluence-suite.md) | Smart money confluence suite |
 | [Auction Market Theory](products/expert-advisors-mt5/auction-market-theory.md) | Auction market theory |
-| [Adaptive Spread Auto Calibrate](products/expert-advisors-mt5/adaptive-spread-auto-calibrate.md) | Self-calibrating spread scalper |
 | [Regime SuperTrend](products/expert-advisors-mt5/regime-supertrend.md) | Regime-filtered SuperTrend |
 | [Psych Daily Stop](products/expert-advisors-mt5/psych-daily-stop.md) | Daily psychological level order |
 | [Local Trade Copier](products/other-trading-tools/local-trade-copier.md) | Local trade copier |
