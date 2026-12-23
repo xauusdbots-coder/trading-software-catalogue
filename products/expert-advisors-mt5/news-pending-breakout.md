@@ -67,7 +67,6 @@ Product page: [News Pending Breakout on xauusdbots.com](https://xauusdbots.com/p
 
 ### Related Research
 
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
 - [Delta Stop Scalper](../expert-advisors-mt5/delta-stop-scalper.md)
 - [Fib Midpoint Breakout](../expert-advisors-mt5/fib-midpoint-breakout.md)
 - [H4 EMA Pending Stop](../expert-advisors-mt5/h4-ema-pending-stop.md)

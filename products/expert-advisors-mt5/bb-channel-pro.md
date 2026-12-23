@@ -73,9 +73,6 @@ Product page: [BB Channel Pro on xauusdbots.com](https://xauusdbots.com/product/
 
 ### Related Research
 
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
-- [Adaptive Spread Live](../expert-advisors-mt5/adaptive-spread-live.md)
-- [Adaptive Spread Scalper](../expert-advisors-mt5/adaptive-spread-scalper.md)
 - [CCI Extreme Rejection](../expert-advisors-mt5/cci-extreme-rejection.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)

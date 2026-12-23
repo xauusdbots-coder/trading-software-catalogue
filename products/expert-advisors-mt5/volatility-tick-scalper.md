@@ -73,8 +73,6 @@ Product page: [Volatility Tick Scalper on xauusdbots.com](https://xauusdbots.com
 
 ### Related Research
 
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
-- [Adaptive Spread Scalper](../expert-advisors-mt5/adaptive-spread-scalper.md)
 - [Delta Stop Scalper](../expert-advisors-mt5/delta-stop-scalper.md)
 - [Gold Tick Burst Scalper](../expert-advisors-mt5/gold-tick-burst-scalper.md)
 

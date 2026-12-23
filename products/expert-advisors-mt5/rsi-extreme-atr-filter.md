@@ -74,7 +74,6 @@ Product page: [RSI Extreme ATR Filter on xauusdbots.com](https://xauusdbots.com/
 
 - [Firebird Envelope TP SL](../expert-advisors-mt5/firebird-envelope-tp-sl.md)
 - [ATR ZigZag Breakout](../expert-advisors-mt5/atr-zigzag-breakout.md)
-- [Adaptive Straddle Guard](../expert-advisors-mt5/adaptive-straddle-guard.md)
 - [BB Channel Pro](../expert-advisors-mt5/bb-channel-pro.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)

@@ -79,8 +79,6 @@ Product page: [VR Rejection Scalper on xauusdbots.com](https://xauusdbots.com/pr
 
 - [VR Wick Rejection Scalper](../expert-advisors-mt5/vr-wick-rejection-scalper.md)
 - [ATR ZigZag Breakout](../expert-advisors-mt5/atr-zigzag-breakout.md)
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
-- [Adaptive Spread Live](../expert-advisors-mt5/adaptive-spread-live.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
 

@@ -78,7 +78,6 @@ Product page: [Straddle Recovery Mode on xauusdbots.com](https://xauusdbots.com/
 ### Related Research
 
 - [London NY Session Straddle](../expert-advisors-mt5/london-ny-session-straddle.md)
-- [Adaptive Straddle Guard](../expert-advisors-mt5/adaptive-straddle-guard.md)
 - [Dual Line Straddle Daily Target](../expert-advisors-mt5/dual-line-straddle-daily-target.md)
 - [EMA Hedged Recovery Basket](../expert-advisors-mt5/ema-hedged-recovery-basket.md)
 

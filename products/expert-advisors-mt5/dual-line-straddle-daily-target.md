@@ -74,7 +74,6 @@ Product page: [Dual Line Straddle Daily Target on xauusdbots.com](https://xauusd
 
 ### Related Research
 
-- [Adaptive Straddle Guard](../expert-advisors-mt5/adaptive-straddle-guard.md)
 - [London NY Session Straddle](../expert-advisors-mt5/london-ny-session-straddle.md)
 - [Proportional Straddle Grid](../expert-advisors-mt5/proportional-straddle-grid.md)
 - [Psych Mid Straddle](../expert-advisors-mt5/psych-mid-straddle.md)

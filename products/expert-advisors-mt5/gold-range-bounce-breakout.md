@@ -75,7 +75,6 @@ Product page: [Gold Range Bounce Breakout on xauusdbots.com](https://xauusdbots.
 - [ATR ZigZag Breakout](../expert-advisors-mt5/atr-zigzag-breakout.md)
 - [Range Breakout](../expert-advisors-mt5/range-breakout.md)
 - [ABCD Fib Failure Breakout](../expert-advisors-mt5/abcd-fib-failure-breakout.md)
-- [Adaptive Straddle Guard](../expert-advisors-mt5/adaptive-straddle-guard.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
 

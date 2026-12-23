@@ -72,9 +72,6 @@ Product page: [Stochastic Virtual Stop Scalper on xauusdbots.com](https://xauusd
 
 ### Related Research
 
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
-- [Adaptive Spread Live](../expert-advisors-mt5/adaptive-spread-live.md)
-- [Adaptive Spread Scalper](../expert-advisors-mt5/adaptive-spread-scalper.md)
 - [BB Channel Pro](../expert-advisors-mt5/bb-channel-pro.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)

@@ -70,7 +70,6 @@ Product page: [Fib Midpoint Breakout on xauusdbots.com](https://xauusdbots.com/p
 - [ABCD Deep Retracement](../expert-advisors-mt5/abcd-deep-retracement.md)
 - [ABCD Retracement Flip](../expert-advisors-mt5/abcd-retracement-flip.md)
 - [ABCD Fib Failure Breakout](../expert-advisors-mt5/abcd-fib-failure-breakout.md)
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
 

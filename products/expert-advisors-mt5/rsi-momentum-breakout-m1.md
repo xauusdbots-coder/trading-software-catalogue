@@ -72,8 +72,6 @@ Product page: [RSI Momentum Breakout M1 on xauusdbots.com](https://xauusdbots.co
 
 - [ABCD Fib Failure Breakout](../expert-advisors-mt5/abcd-fib-failure-breakout.md)
 - [ATR ZigZag Breakout](../expert-advisors-mt5/atr-zigzag-breakout.md)
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
-- [Adaptive Spread Live](../expert-advisors-mt5/adaptive-spread-live.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
 

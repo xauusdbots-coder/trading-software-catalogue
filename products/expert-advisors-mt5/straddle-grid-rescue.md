@@ -83,7 +83,6 @@ Product page: [Straddle Grid Rescue on xauusdbots.com](https://xauusdbots.com/pr
 
 - [Proportional Straddle Grid](../expert-advisors-mt5/proportional-straddle-grid.md)
 - [Step Ladder Averaging Lock](../expert-advisors-mt5/step-ladder-averaging-lock.md)
-- [Adaptive Straddle Guard](../expert-advisors-mt5/adaptive-straddle-guard.md)
 - [Dual Line Grid](../expert-advisors-mt5/dual-line-grid.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)

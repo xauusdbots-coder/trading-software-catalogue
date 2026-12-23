@@ -70,9 +70,6 @@ Product page: [Delta Stop Scalper on xauusdbots.com](https://xauusdbots.com/prod
 
 ### Related Research
 
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
-- [Adaptive Spread Live](../expert-advisors-mt5/adaptive-spread-live.md)
-- [Adaptive Spread Scalper](../expert-advisors-mt5/adaptive-spread-scalper.md)
 - [MA Channel Scalper](../expert-advisors-mt5/ma-channel-scalper.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)

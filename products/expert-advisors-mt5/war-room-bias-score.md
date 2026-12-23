@@ -75,7 +75,6 @@ Product page: [War Room Bias Score on xauusdbots.com](https://xauusdbots.com/pro
 ### Related Research
 
 - [ATR ZigZag Breakout](../expert-advisors-mt5/atr-zigzag-breakout.md)
-- [Adaptive Straddle Guard](../expert-advisors-mt5/adaptive-straddle-guard.md)
 - [Gold Range Bounce Breakout](../expert-advisors-mt5/gold-range-bounce-breakout.md)
 - [RSI Extreme ATR Filter](../expert-advisors-mt5/rsi-extreme-atr-filter.md)
 

@@ -67,7 +67,6 @@ Product page: [Tick Jump Scalper on xauusdbots.com](https://xauusdbots.com/produ
 
 ### Related Research
 
-- [Adaptive Spread Scalper](../expert-advisors-mt5/adaptive-spread-scalper.md)
 - [Gold Tick Burst Scalper](../expert-advisors-mt5/gold-tick-burst-scalper.md)
 - [Pulse Momentum Scalper](../expert-advisors-mt5/pulse-momentum-scalper.md)
 - [Volatility Tick Scalper](../expert-advisors-mt5/volatility-tick-scalper.md)

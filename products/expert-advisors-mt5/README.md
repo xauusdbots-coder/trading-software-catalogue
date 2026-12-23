@@ -2,17 +2,13 @@
 
 Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research.
 
-**128 documented** · [Catalogue home](../../README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md)
+**124 documented** · [Catalogue home](../../README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md)
 
 | Product | Classification |
 |---|---|
 | [ABCD Deep Retracement](abcd-deep-retracement.md) | Fibonacci retracement |
 | [ABCD Fib Failure Breakout](abcd-fib-failure-breakout.md) | Fibonacci pattern failure |
 | [ABCD Retracement Flip](abcd-retracement-flip.md) | Fibonacci retracement with direction switch |
-| [Adaptive Spread Auto Calibrate](adaptive-spread-auto-calibrate.md) | Self-calibrating spread scalper |
-| [Adaptive Spread Live](adaptive-spread-live.md) | Cost-aware pending order scalper |
-| [Adaptive Spread Scalper](adaptive-spread-scalper.md) | Spread-adaptive scalper |
-| [Adaptive Straddle Guard](adaptive-straddle-guard.md) | Volatility-adaptive straddle |
 | [ATR ZigZag Breakout](atr-zigzag-breakout.md) | Volatility-based swing breakout |
 | [Auction Market Theory](auction-market-theory.md) | Auction market theory |
 | [BB Channel Pro](bb-channel-pro.md) | Bollinger mean reversion |

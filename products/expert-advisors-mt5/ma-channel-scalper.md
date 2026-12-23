@@ -74,10 +74,8 @@ Product page: [MA Channel Scalper on xauusdbots.com](https://xauusdbots.com/prod
 
 ### Related Research
 
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
 - [Delta Stop Scalper](../expert-advisors-mt5/delta-stop-scalper.md)
 - [Volatility Tick Scalper](../expert-advisors-mt5/volatility-tick-scalper.md)
-- [Adaptive Spread Live](../expert-advisors-mt5/adaptive-spread-live.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
 

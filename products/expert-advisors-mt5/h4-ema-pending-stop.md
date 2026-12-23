@@ -75,7 +75,6 @@ Product page: [H4 EMA Pending Stop on xauusdbots.com](https://xauusdbots.com/pro
 - [H4 EMA Breakout](../expert-advisors-mt5/h4-ema-breakout.md)
 - [ABCD Fib Failure Breakout](../expert-advisors-mt5/abcd-fib-failure-breakout.md)
 - [ATR ZigZag Breakout](../expert-advisors-mt5/atr-zigzag-breakout.md)
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
 

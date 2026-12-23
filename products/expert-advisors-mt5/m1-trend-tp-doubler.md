@@ -73,8 +73,6 @@ Product page: [M1 Trend TP Doubler on xauusdbots.com](https://xauusdbots.com/pro
 
 - [Gold EMA Pullback Scalper](../expert-advisors-mt5/gold-ema-pullback-scalper.md)
 - [Progressive Stop Trend](../expert-advisors-mt5/progressive-stop-trend.md)
-- [Adaptive Spread Auto Calibrate](../expert-advisors-mt5/adaptive-spread-auto-calibrate.md)
-- [Adaptive Spread Live](../expert-advisors-mt5/adaptive-spread-live.md)
 
 [Category](README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md) · [Catalogue home](../../README.md)
 

@@ -77,7 +77,6 @@ Website: [xauusdbots.com](https://xauusdbots.com/)
 ### Related Research
 
 - [Pulse Momentum Scalper](../expert-advisors-mt5/pulse-momentum-scalper.md)
-- [Adaptive Spread Scalper](../expert-advisors-mt5/adaptive-spread-scalper.md)
 - [M1 Momentum Scalper](../expert-advisors-mt5/m1-momentum-scalper.md)
 - [Tick Jump Scalper](../expert-advisors-mt5/tick-jump-scalper.md)
 
