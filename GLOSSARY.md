@@ -100,7 +100,7 @@ A view of how much volume traded at each price, rather than at each time.
 
 **Interested in exploring the actual implementation?**
 
-This repository holds documentation only. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
+This repository holds documentation and [free demo versions](demo-ex5/README.md). It does not hold source code. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
 
 **[Join the private Discord community](https://discord.gg/Qrby4Pda3N)** · [xauusdbots.com](https://xauusdbots.com/)
 

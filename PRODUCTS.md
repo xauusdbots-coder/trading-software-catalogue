@@ -2,8 +2,8 @@
 
 | Category | Documented | Focus |
 |---|---:|---|
-| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 124 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
-| [ICT / SMC Strategies](products/ict-smc-strategies/README.md) | 53 | Liquidity, market structure, fair value gap and order block models for MetaTrader 5. |
+| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 129 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
+| [ICT / SMC Strategies](products/ict-smc-strategies/README.md) | 59 | Liquidity, market structure, fair value gap and order block models for MetaTrader 5. |
 | [Indicators](products/indicators/README.md) | 7 | Chart indicators and on-chart information panels for MetaTrader 5. |
 | [Scripts](products/scripts/README.md) | 1 | Single-run MQL5 utilities. |
 | [Trading Tools](products/other-trading-tools/README.md) | 19 | Trade copiers, alerting, reporting, account protection and data tools for MetaTrader 5. |
@@ -16,6 +16,7 @@
 - **[ATR ZigZag Breakout](products/expert-advisors-mt5/atr-zigzag-breakout.md)**: Uses volatility-scaled swings to define structure, then positions pending orders for a break of the most recently confirmed swing.
 - **[Auction Market Theory](products/expert-advisors-mt5/auction-market-theory.md)**: Separates balanced from imbalanced conditions, fading failed auctions in balance and following momentum when the market is out of balance.
 - **[BB Channel Pro](products/expert-advisors-mt5/bb-channel-pro.md)**: Looks for price stretched to the edge of its channel and manages the return with several independent exit filters.
+- **[BB RSI Stop Scalper](products/expert-advisors-mt5/bb-rsi-stop-scalper.md)**: Uses Bollinger Bands and RSI to spot stretched price, then places pending stop orders and trails the position.
 - **[BB Squeeze Trend Breakout](products/expert-advisors-mt5/bb-squeeze-trend-breakout.md)**: Waits for volatility to compress, then trades the expansion when trend and momentum filters agree.
 - **[CCI Extreme Rejection](products/expert-advisors-mt5/cci-extreme-rejection.md)**: Identifies stretched rallies and sell-offs with CCI and trades the rejection, using a moving-average filter for context.
 - **[Chart Arrow Signal Trader](products/expert-advisors-mt5/chart-arrow-signal-trader.md)**: Reads buy and sell objects drawn by a chart indicator and turns them into managed trades, automating indicators that have no trading code.
@@ -30,6 +31,7 @@
 - **[Delta Stop Scalper](products/expert-advisors-mt5/delta-stop-scalper.md)**: Works one direction at a time with pending stops that adapt to spread, keeping the logic compact and easy to study.
 - **[Dual Line Grid](products/expert-advisors-mt5/dual-line-grid.md)**: Follows price with trailing buy and sell lines, using an averaging sequence to manage positions when the market moves against the first entry.
 - **[Dual Line Straddle Daily Target](products/expert-advisors-mt5/dual-line-straddle-daily-target.md)**: A reversed take on the dual-line idea, using a constant lot size and daily profit and loss targets.
+- **[Dynamic Recovery Grid](products/expert-advisors-mt5/dynamic-recovery-grid.md)**: Manages a one-direction basket with dynamic lot progression, news and session filters, and rebuilds its state after a restart. Recovery grids carry high drawdown risk.
 - **[EMA Hedged Recovery Basket](products/expert-advisors-mt5/ema-hedged-recovery-basket.md)**: Takes its first direction from moving averages, then alternates sides as a recovery basket works toward a combined exit.
 - **[Envelope Stop Breakout](products/expert-advisors-mt5/envelope-stop-breakout.md)**: Filters out ranging conditions and places pending stops around a moving-average envelope.
 - **[Falcon MultiTF Momentum](products/expert-advisors-mt5/falcon-multitf-momentum.md)**: Looks for momentum agreement across several timeframes, with modes for scalping, day trading and longer holding periods.
@@ -48,6 +50,7 @@
 - **[Five-Signal Confluence](products/expert-advisors-mt5/five-signal-confluence.md)**: Combines RSI, Stochastic, SuperTrend, CCI and price action into one confirmation count, with partial position closing.
 - **[Flip Martingale](products/expert-advisors-mt5/flip-martingale.md)**: Switches direction after each close and multiplies its lot size, a compact example for studying progression risk.
 - **[Gap Arbitrage Receiver](products/expert-advisors-mt5/gap-arbitrage-receiver.md)**: The receiving side of a two-terminal system that compares a faster price feed with a slower one and reacts to the gap.
+- **[Gold Ceiling Floor Breakout](products/expert-advisors-mt5/gold-ceiling-floor-breakout.md)**: Maps several layers of swing highs and lows on gold and trades the break of those levels.
 - **[Gold Cross Strength Ranker](products/expert-advisors-mt5/gold-cross-strength-ranker.md)**: Scores gold against several currencies, ranks the crosses and trades the strongest or weakest of the group.
 - **[Gold EMA Pullback ADX Trend](products/expert-advisors-mt5/gold-ema-pullback-adx-trend.md)**: Buys and sells pullbacks inside a trend, using ADX to avoid weak directional conditions.
 - **[Gold EMA Pullback HTF Trend](products/expert-advisors-mt5/gold-ema-pullback-htf-trend.md)**: Aligns a gold pullback entry with the prevailing higher-timeframe trend.
@@ -85,6 +88,7 @@
 - **[Order Flow Signal Executor](products/expert-advisors-mt5/order-flow-signal-executor.md)**: Turns footprint signals from an external Python engine into managed MetaTrader 5 positions.
 - **[Perfect Trend Bands](products/expert-advisors-mt5/perfect-trend-bands.md)**: Requires three trend bands to agree and distributes the exit over three reward-based targets, with Telegram alerts.
 - **[Pingala Prasthara](products/expert-advisors-mt5/pingala-prasthara.md)**: Applies the ancient Pingala Prasthara binary sequence to market structure, as an experimental research project.
+- **[Pivot Hunter](products/expert-advisors-mt5/pivot-hunter.md)**: Reads pivots on several timeframes, trades the breakout and follows it with a fast trailing stop.
 - **[PR Trend Engine](products/expert-advisors-mt5/pr-trend-engine.md)**: An MQL5 implementation of the PR trend model first researched as a Pine Script v6 indicator.
 - **[Progressive Stop Trend](products/expert-advisors-mt5/progressive-stop-trend.md)**: Uses simple moving-average direction and adapts its stop policy after winning trades.
 - **[Proportional Straddle Grid](products/expert-advisors-mt5/proportional-straddle-grid.md)**: Scales grid distances to the price of the instrument, so spacing stays proportional as the market moves.
@@ -107,6 +111,7 @@
 - **[RSI Momentum Breakout M1](products/expert-advisors-mt5/rsi-momentum-breakout-m1.md)**: Combines RSI momentum with a short-term structure break on the M1 chart.
 - **[Sidus MA Crossover](products/expert-advisors-mt5/sidus-ma-crossover.md)**: Trades a dual moving-average crossover with break-even, trailing and basket controls.
 - **[Signal Desk Graded](products/expert-advisors-mt5/signal-desk-graded.md)**: Trades the graded rules behind the Signal Desk dashboard, splitting each signal over three targets and posting it to Telegram.
+- **[Smash Multi Confirm](products/expert-advisors-mt5/smash-multi-confirm.md)**: Asks RSI, Stochastic, SuperTrend, CCI and price action to agree before it takes a trade, with extra filters on top.
 - **[SNR Rejection Breakout](products/expert-advisors-mt5/snr-rejection-breakout.md)**: Works support and resistance from both sides, trading rejection or breakout across a configurable symbol list.
 - **[Stacked Lot Basket](products/expert-advisors-mt5/stacked-lot-basket.md)**: Splits exposure into several tickets that scale with account balance and manages them as one basket.
 - **[Stacked Lot Reverse Pyramid](products/expert-advisors-mt5/stacked-lot-reverse-pyramid.md)**: Applies the stacked-ticket model in reverse to compare how the two directions behave.
@@ -137,6 +142,8 @@
 
 ## ICT / SMC Strategies
 
+- **[Breaker Point](products/ict-smc-strategies/breaker-point.md)**: Waits for price to run old liquidity and shift structure, then looks for a limit entry when price comes back to the breaker block.
+- **[Bullet Window](products/ict-smc-strategies/bullet-window.md)**: Looks for a fair value gap inside a fixed New York time window and works a limit order in that gap.
 - **[Candle Range Theory](products/ict-smc-strategies/candle-range-theory.md)**: Marks a higher-timeframe range candle, waits for a sweep and close back inside, and targets the opposite side of the range.
 - **[CRT Protocol](products/ict-smc-strategies/crt-protocol.md)**: Builds New York-aligned range candles, then scores each setup against a structured protocol before allowing an entry.
 - **[Dynamic Liquidity Mirror](products/ict-smc-strategies/dynamic-liquidity-mirror.md)**: Mirrors the direction of the Dynamic Liquidity engine so both sides of the same liquidity idea can be researched.
@@ -169,6 +176,7 @@
 - **[Midnight Deception](products/ict-smc-strategies/midnight-deception.md)**: Watches for a raid on the Asian session range around the New York midnight open and requires a structure shift before it considers a reversal trade.
 - **[MMXM Engine](products/ict-smc-strategies/mmxm-engine.md)**: Models the phases of an ICT market maker sequence and trades one setup at a time.
 - **[Multi-TF Structure Sweep](products/ict-smc-strategies/multi-tf-structure-sweep.md)**: Connects swing structure across timeframes with sweep behaviour to define direction and entry.
+- **[Opening Gap](products/ict-smc-strategies/opening-gap.md)**: Tracks new week and new day opening gaps and waits for price to return and show a confirmed rejection.
 - **[OTE Fib Retracement](products/ict-smc-strategies/ote-fib-retracement.md)**: Identifies a completed swing and looks for an optimal trade entry retracement, scaling out over three targets.
 - **[Premium Zones](products/ict-smc-strategies/premium-zones.md)**: Confirms pivot reactions inside active supply and demand zones and takes partial profit along the way.
 - **[Premium Zones Telegram Signal](products/ict-smc-strategies/premium-zones-telegram-signal.md)**: Sends the Premium Zones confluence signal to Telegram with stop and target levels. It does not trade.
@@ -181,7 +189,9 @@
 - **[Psych Sweep Reclaim Limit](products/ict-smc-strategies/psych-sweep-reclaim-limit.md)**: Waits for a full sweep-to-retracement sequence and enters by limit order, with later levels as staged targets.
 - **[Psych Sweep Stop Orders](products/ict-smc-strategies/psych-sweep-stop-orders.md)**: Uses only stop orders at round-number levels, so price must move in the intended direction before a trade opens.
 - **[Regime Liquidity Sweep](products/ict-smc-strategies/regime-liquidity-sweep.md)**: Improves swing qualification in the regime-filtered sweep model so minor swings carry less weight.
+- **[Relay Block](products/ict-smc-strategies/relay-block.md)**: Finds a candle that retests an order block, holds it and takes over its role, then works a limit order there.
 - **[Round Number FVG](products/ict-smc-strategies/round-number-fvg.md)**: Places stop orders at round-number levels on gold and uses a fair value gap as the qualifying filter.
+- **[Silver Divergence](products/ict-smc-strategies/silver-divergence.md)**: Compares gold with silver. When one metal runs an old swing and the other holds, it waits for gold to confirm the turn. Only gold is traded.
 - **[SMC BOS High Score](products/ict-smc-strategies/smc-bos-high-score.md)**: Trades structure breaks and character changes only when the wider confluence score is high.
 - **[SMC Confluence Suite](products/ict-smc-strategies/smc-confluence-suite.md)**: Brings structure, order blocks, gaps, sweeps and trade location into one scored smart money engine.
 - **[SMC Inside OTE](products/ict-smc-strategies/smc-inside-ote.md)**: Trades only while price is inside the optimal trade entry zone with a clear directional score.
@@ -189,6 +199,7 @@
 - **[SMC Order Block V6](products/ict-smc-strategies/smc-order-block-v6.md)**: An MQL5 conversion of a TradingView order block study, using fair value gaps as confirmation.
 - **[Sweep FVG CISD Model](products/ict-smc-strategies/sweep-fvg-cisd-model.md)**: Moves from a key liquidity sweep to a gap retest and delivery change, with an optional silver correlation helper.
 - **[Timeframe Alignment Fib](products/ict-smc-strategies/timeframe-alignment-fib.md)**: Aligns higher-timeframe bias with a change in delivery, then looks for a Fibonacci retracement entry.
+- **[Twin Gap](products/ict-smc-strategies/twin-gap.md)**: Looks for two opposite fair value gaps that overlap and works a limit order in the shared area.
 - **[Volume Profile OB Tactician](products/ict-smc-strategies/volume-profile-ob-tactician.md)**: Joins session volume profile with order blocks to judge where price may be accepted or rejected.
 
 ## Indicators
@@ -231,7 +242,7 @@
 
 **Interested in exploring the actual implementation?**
 
-This repository holds documentation only. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
+This repository holds documentation and [free demo versions](demo-ex5/README.md). It does not hold source code. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
 
 **[Join the private Discord community](https://discord.gg/Qrby4Pda3N)** · [xauusdbots.com](https://xauusdbots.com/)
 

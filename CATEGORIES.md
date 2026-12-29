@@ -4,8 +4,8 @@ Products are filed by what they do. Smart money models have their own section ev
 
 | Category | Documented | Focus |
 |---|---:|---|
-| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 124 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
-| [ICT / SMC Strategies](products/ict-smc-strategies/README.md) | 53 | Liquidity, market structure, fair value gap and order block models for MetaTrader 5. |
+| [MT5 Expert Advisors](products/expert-advisors-mt5/README.md) | 129 | Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research. |
+| [ICT / SMC Strategies](products/ict-smc-strategies/README.md) | 59 | Liquidity, market structure, fair value gap and order block models for MetaTrader 5. |
 | [Indicators](products/indicators/README.md) | 7 | Chart indicators and on-chart information panels for MetaTrader 5. |
 | [Scripts](products/scripts/README.md) | 1 | Single-run MQL5 utilities. |
 | [Trading Tools](products/other-trading-tools/README.md) | 19 | Trade copiers, alerting, reporting, account protection and data tools for MetaTrader 5. |
@@ -138,7 +138,7 @@ One product can appear under several concepts.
 
 **Interested in exploring the actual implementation?**
 
-This repository holds documentation only. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
+This repository holds documentation and [free demo versions](demo-ex5/README.md). It does not hold source code. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
 
 **[Join the private Discord community](https://discord.gg/Qrby4Pda3N)** · [xauusdbots.com](https://xauusdbots.com/)
 

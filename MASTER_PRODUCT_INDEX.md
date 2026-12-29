@@ -1,6 +1,6 @@
 # Master Product Index
 
-**204 documented products.** Jump to: [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z)
+**215 documented products.** Jump to: [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z)
 
 ## A
 
@@ -20,7 +20,10 @@
 | Product | Category | Classification |
 |---|---|---|
 | [BB Channel Pro](products/expert-advisors-mt5/bb-channel-pro.md) | MT5 Expert Advisors | Bollinger mean reversion |
+| [BB RSI Stop Scalper](products/expert-advisors-mt5/bb-rsi-stop-scalper.md) | MT5 Expert Advisors | Bollinger and RSI scalper |
 | [BB Squeeze Trend Breakout](products/expert-advisors-mt5/bb-squeeze-trend-breakout.md) | MT5 Expert Advisors | Volatility squeeze breakout |
+| [Breaker Point](products/ict-smc-strategies/breaker-point.md) | ICT / SMC Strategies | ICT breaker block |
+| [Bullet Window](products/ict-smc-strategies/bullet-window.md) | ICT / SMC Strategies | ICT silver bullet |
 
 ## C
 
@@ -51,6 +54,7 @@
 | [Dual Line Straddle Daily Target](products/expert-advisors-mt5/dual-line-straddle-daily-target.md) | MT5 Expert Advisors | Dual line straddle |
 | [Dynamic Liquidity Mirror](products/ict-smc-strategies/dynamic-liquidity-mirror.md) | ICT / SMC Strategies | Mirrored liquidity sweep |
 | [Dynamic Liquidity Score](products/ict-smc-strategies/dynamic-liquidity-score.md) | ICT / SMC Strategies | Scored liquidity sweep |
+| [Dynamic Recovery Grid](products/expert-advisors-mt5/dynamic-recovery-grid.md) | MT5 Expert Advisors | One-side recovery grid |
 
 ## E
 
@@ -86,6 +90,7 @@
 | Product | Category | Classification |
 |---|---|---|
 | [Gap Arbitrage Receiver](products/expert-advisors-mt5/gap-arbitrage-receiver.md) | MT5 Expert Advisors | Cross-broker gap trading |
+| [Gold Ceiling Floor Breakout](products/expert-advisors-mt5/gold-ceiling-floor-breakout.md) | MT5 Expert Advisors | Swing ceiling and floor breakout |
 | [Gold Cross Strength Ranker](products/expert-advisors-mt5/gold-cross-strength-ranker.md) | MT5 Expert Advisors | Relative strength ranking |
 | [Gold EMA Pullback ADX Trend](products/expert-advisors-mt5/gold-ema-pullback-adx-trend.md) | MT5 Expert Advisors | Trend pullback with strength filter |
 | [Gold EMA Pullback HTF Trend](products/expert-advisors-mt5/gold-ema-pullback-htf-trend.md) | MT5 Expert Advisors | Trend pullback with higher-timeframe filter |
@@ -187,6 +192,7 @@
 
 | Product | Category | Classification |
 |---|---|---|
+| [Opening Gap](products/ict-smc-strategies/opening-gap.md) | ICT / SMC Strategies | ICT opening gaps |
 | [Oracle Squeeze Scalper](products/expert-advisors-mt5/oracle-squeeze-scalper.md) | MT5 Expert Advisors | Squeeze basket scalping |
 | [Order Flow Signal Executor](products/expert-advisors-mt5/order-flow-signal-executor.md) | MT5 Expert Advisors | Footprint signal execution |
 | [OTE Fib Retracement](products/ict-smc-strategies/ote-fib-retracement.md) | ICT / SMC Strategies | Optimal trade entry |
@@ -198,6 +204,7 @@
 | [Perfect Trend Bands](products/expert-advisors-mt5/perfect-trend-bands.md) | MT5 Expert Advisors | Trend band confluence |
 | [Perfect Trend Confluence Indicator](products/indicators/perfect-trend-confluence-indicator.md) | Indicators | Trend band confluence indicator |
 | [Pingala Prasthara](products/expert-advisors-mt5/pingala-prasthara.md) | MT5 Expert Advisors | Mathematical sequence research |
+| [Pivot Hunter](products/expert-advisors-mt5/pivot-hunter.md) | MT5 Expert Advisors | Multi-timeframe pivot breakout |
 | [PR Trend Engine](products/expert-advisors-mt5/pr-trend-engine.md) | MT5 Expert Advisors | Trend engine |
 | [Premium Zones](products/ict-smc-strategies/premium-zones.md) | ICT / SMC Strategies | Supply and demand zones |
 | [Premium Zones Telegram Signal](products/ict-smc-strategies/premium-zones-telegram-signal.md) | ICT / SMC Strategies | Supply and demand alerts |
@@ -232,6 +239,7 @@
 | [Regime Liquidity Sweep](products/ict-smc-strategies/regime-liquidity-sweep.md) | ICT / SMC Strategies | Regime-filtered sweep with swing strength |
 | [Regime SuperTrend](products/expert-advisors-mt5/regime-supertrend.md) | MT5 Expert Advisors | Regime-filtered SuperTrend |
 | [Regime SuperTrend Psych](products/expert-advisors-mt5/regime-supertrend-psych.md) | MT5 Expert Advisors | Regime SuperTrend with psychological levels |
+| [Relay Block](products/ict-smc-strategies/relay-block.md) | ICT / SMC Strategies | ICT propulsion block |
 | [Reverse Copier Suite](products/other-trading-tools/reverse-copier-suite.md) | Trading Tools | Reverse trade copier |
 | [Reverse Squeeze Basket](products/expert-advisors-mt5/reverse-squeeze-basket.md) | MT5 Expert Advisors | Reversed squeeze basket |
 | [Round Number FVG](products/ict-smc-strategies/round-number-fvg.md) | ICT / SMC Strategies | Fair value gap at round numbers |
@@ -246,6 +254,8 @@
 | [Semi Auto Basket Manager](products/other-trading-tools/semi-auto-basket-manager.md) | Trading Tools | Semi-automatic basket manager |
 | [Sidus MA Crossover](products/expert-advisors-mt5/sidus-ma-crossover.md) | MT5 Expert Advisors | Moving average crossover |
 | [Signal Desk Graded](products/expert-advisors-mt5/signal-desk-graded.md) | MT5 Expert Advisors | Graded signal execution |
+| [Silver Divergence](products/ict-smc-strategies/silver-divergence.md) | ICT / SMC Strategies | ICT SMT divergence |
+| [Smash Multi Confirm](products/expert-advisors-mt5/smash-multi-confirm.md) | MT5 Expert Advisors | Multi-indicator confirmation |
 | [SMC BOS High Score](products/ict-smc-strategies/smc-bos-high-score.md) | ICT / SMC Strategies | Structure break with confluence score |
 | [SMC Confluence Suite](products/ict-smc-strategies/smc-confluence-suite.md) | ICT / SMC Strategies | Smart money confluence suite |
 | [SMC Confluence Suite Indicator](products/indicators/smc-confluence-suite-indicator.md) | Indicators | Smart money chart study |
@@ -278,6 +288,7 @@
 | [Trailing Pending Grid](products/expert-advisors-mt5/trailing-pending-grid.md) | MT5 Expert Advisors | Trailing pending grid |
 | [Triple Supertrend Adaptive 3TP](products/expert-advisors-mt5/triple-supertrend-adaptive-3tp.md) | MT5 Expert Advisors | Triple SuperTrend consensus |
 | [Triple Supertrend Consensus Telegram](products/expert-advisors-mt5/triple-supertrend-consensus-telegram.md) | MT5 Expert Advisors | Triple SuperTrend with alerts |
+| [Twin Gap](products/ict-smc-strategies/twin-gap.md) | ICT / SMC Strategies | ICT balanced price range |
 
 ## U
 
@@ -325,7 +336,7 @@
 
 **Interested in exploring the actual implementation?**
 
-This repository holds documentation only. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
+This repository holds documentation and [free demo versions](demo-ex5/README.md). It does not hold source code. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
 
 **[Join the private Discord community](https://discord.gg/Qrby4Pda3N)** · [xauusdbots.com](https://xauusdbots.com/)
 
