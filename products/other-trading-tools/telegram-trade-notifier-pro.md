@@ -4,6 +4,14 @@
 
 Publishes trade events and daily, weekly and monthly reports to Telegram, controlled from an on-chart panel.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Telegram_Trade_Notifier_Pro_2.01_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Telegram_Trade_Notifier_Pro_2.01_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Telegram Trade Notifier Pro is an Expert Advisor utility for MetaTrader 5, classified as **Telegram trade reporting**. It belongs to the [Trading Tools](README.md) section of the XAUUSD BOTS catalogue.

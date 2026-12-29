@@ -4,6 +4,14 @@
 
 Blends free RSS news headlines with technical readings to form a directional view for gold and delivers it to the chart and Telegram without a paid data feed.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_AI_News_Signal_Engine_1.10_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_AI_News_Signal_Engine_1.10_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 AI News Signal Engine is an Expert Advisor utility for MetaTrader 5, classified as **news-aware signal analysis**. It belongs to the [Trading Tools](README.md) section of the XAUUSD BOTS catalogue.

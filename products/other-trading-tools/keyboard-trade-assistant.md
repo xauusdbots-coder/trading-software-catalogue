@@ -4,6 +4,14 @@
 
 Adds keyboard-driven market and pending order entry to the chart with a live information panel.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Keyboard_Trade_Assistant_1.20_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Keyboard_Trade_Assistant_1.20_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Keyboard Trade Assistant is an Expert Advisor utility for MetaTrader 5, classified as **manual trading assistant**. It belongs to the [Trading Tools](README.md) section of the XAUUSD BOTS catalogue.
