@@ -4,6 +4,14 @@
 
 Trades structure breaks and character changes only when the wider confluence score is high.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_SMC_BOS_High_Score_1.00_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_SMC_BOS_High_Score_1.00_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 SMC BOS High Score is an Expert Advisor for MetaTrader 5, classified as **structure break with confluence score**. It belongs to the [ICT / SMC Strategies](README.md) section of the XAUUSD BOTS catalogue.

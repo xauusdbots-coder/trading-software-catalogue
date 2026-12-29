@@ -2,10 +2,12 @@
 
 Liquidity, market structure, fair value gap and order block models for MetaTrader 5.
 
-**53 documented** · [Catalogue home](../../README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md)
+**59 documented** · [Catalogue home](../../README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md)
 
 | Product | Classification |
 |---|---|
+| [Breaker Point](breaker-point.md) | ICT breaker block |
+| [Bullet Window](bullet-window.md) | ICT silver bullet |
 | [Candle Range Theory](candle-range-theory.md) | Candle Range Theory |
 | [CRT Protocol](crt-protocol.md) | Candle Range Theory |
 | [Dynamic Liquidity Mirror](dynamic-liquidity-mirror.md) | Mirrored liquidity sweep |
@@ -38,6 +40,7 @@ Liquidity, market structure, fair value gap and order block models for MetaTrade
 | [Midnight Deception](midnight-deception.md) | ICT Judas swing reversal |
 | [MMXM Engine](mmxm-engine.md) | Market maker model |
 | [Multi-TF Structure Sweep](multi-tf-structure-sweep.md) | Multi-timeframe market structure |
+| [Opening Gap](opening-gap.md) | ICT opening gaps |
 | [OTE Fib Retracement](ote-fib-retracement.md) | Optimal trade entry |
 | [Premium Zones](premium-zones.md) | Supply and demand zones |
 | [Premium Zones Telegram Signal](premium-zones-telegram-signal.md) | Supply and demand alerts |
@@ -50,7 +53,9 @@ Liquidity, market structure, fair value gap and order block models for MetaTrade
 | [Psych Sweep Reclaim Limit](psych-sweep-reclaim-limit.md) | Sweep and reclaim |
 | [Psych Sweep Stop Orders](psych-sweep-stop-orders.md) | Sweep with stop orders |
 | [Regime Liquidity Sweep](regime-liquidity-sweep.md) | Regime-filtered sweep with swing strength |
+| [Relay Block](relay-block.md) | ICT propulsion block |
 | [Round Number FVG](round-number-fvg.md) | Fair value gap at round numbers |
+| [Silver Divergence](silver-divergence.md) | ICT SMT divergence |
 | [SMC BOS High Score](smc-bos-high-score.md) | Structure break with confluence score |
 | [SMC Confluence Suite](smc-confluence-suite.md) | Smart money confluence suite |
 | [SMC Inside OTE](smc-inside-ote.md) | Optimal trade entry zone |
@@ -58,13 +63,14 @@ Liquidity, market structure, fair value gap and order block models for MetaTrade
 | [SMC Order Block V6](smc-order-block-v6.md) | Order block confirmation |
 | [Sweep FVG CISD Model](sweep-fvg-cisd-model.md) | Sweep, gap and delivery change |
 | [Timeframe Alignment Fib](timeframe-alignment-fib.md) | ICT timeframe alignment |
+| [Twin Gap](twin-gap.md) | ICT balanced price range |
 | [Volume Profile OB Tactician](volume-profile-ob-tactician.md) | Volume profile and order blocks |
 
 ## Source Code Access
 
 **Interested in exploring the actual implementation?**
 
-This repository holds documentation only. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
+This repository holds documentation and [free demo versions](../../demo-ex5/README.md). It does not hold source code. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
 
 **[Join the private Discord community](https://discord.gg/Qrby4Pda3N)** · [xauusdbots.com](https://xauusdbots.com/)
 

@@ -4,6 +4,14 @@
 
 Trades swing sweeps in line with higher-timeframe bias and shows its current state on the chart.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Liquidity_Sweep_HTF_Bias_1.20_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Liquidity_Sweep_HTF_Bias_1.20_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Liquidity Sweep HTF Bias is an Expert Advisor for MetaTrader 5, classified as **sweep with higher-timeframe bias**. It belongs to the [ICT / SMC Strategies](README.md) section of the XAUUSD BOTS catalogue.

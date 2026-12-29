@@ -4,6 +4,14 @@
 
 Watches for a raid on the Asian session range around the New York midnight open and requires a structure shift before it considers a reversal trade.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Midnight_Deception_1.00_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Midnight_Deception_1.00_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Midnight Deception is an Expert Advisor for MetaTrader 5, classified as **ICT Judas swing reversal**. It belongs to the [ICT / SMC Strategies](README.md) section of the XAUUSD BOTS catalogue.

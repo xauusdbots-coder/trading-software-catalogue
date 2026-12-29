@@ -4,6 +4,15 @@
 
 Moves from a key liquidity sweep to a gap retest and delivery change, with an optional silver correlation helper.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Sweep_FVG_CISD_Model_1.00_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Sweep_FVG_CISD_Model_1.00_DEMO.ex5)**
+- **[Download XAUUSDBOTS_Sweep_FVG_CISD_Model_XAGUSD_SMT_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Sweep_FVG_CISD_Model_XAGUSD_SMT_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Sweep FVG CISD Model is an Expert Advisor for MetaTrader 5, classified as **sweep, gap and delivery change**. It belongs to the [ICT / SMC Strategies](README.md) section of the XAUUSD BOTS catalogue.
