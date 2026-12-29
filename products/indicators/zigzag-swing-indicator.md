@@ -4,6 +4,14 @@
 
 Plots the swing points used by the ABCD research family, so the structure can be checked by eye.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_ZigZag_Swing_Indicator_1.00_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_ZigZag_Swing_Indicator_1.00_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 ZigZag Swing Indicator is an Indicator for MetaTrader 5, classified as **zigZag swing indicator**. It belongs to the [Indicators](README.md) section of the XAUUSD BOTS catalogue.
