@@ -4,6 +4,14 @@
 
 A one-position-at-a-time confluence engine that needs trend, market state and structure to line up before it opens a trade.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Confluence_Single_Entry_1.13_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Confluence_Single_Entry_1.13_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Confluence Single Entry is an Expert Advisor for MetaTrader 5, classified as **multi-factor confluence**. It belongs to the [MT5 Expert Advisors](README.md) section of the XAUUSD BOTS catalogue.

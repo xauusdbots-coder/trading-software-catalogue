@@ -4,6 +4,14 @@
 
 The base model of the Gold EMA Pullback family, combining trend, momentum and volatility for short-term gold entries.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Gold_EMA_Pullback_Scalper_1.01_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Gold_EMA_Pullback_Scalper_1.01_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Gold EMA Pullback Scalper is an Expert Advisor for MetaTrader 5, classified as **trend pullback scalping**. It belongs to the [MT5 Expert Advisors](README.md) section of the XAUUSD BOTS catalogue.

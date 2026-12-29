@@ -4,6 +4,14 @@
 
 Defines a breakout on the higher timeframe and waits for a pullback, instead of chasing the initial move.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Daily_Breakout_Pullback_1.02_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Daily_Breakout_Pullback_1.02_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Daily Breakout Pullback is an Expert Advisor for MetaTrader 5, classified as **multi-timeframe breakout pullback**. It belongs to the [MT5 Expert Advisors](README.md) section of the XAUUSD BOTS catalogue.

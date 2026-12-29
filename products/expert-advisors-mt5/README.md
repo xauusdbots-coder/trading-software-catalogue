@@ -2,7 +2,7 @@
 
 Automated trading systems written in MQL5: breakout, trend, mean reversion, grid, hedge and scalping research.
 
-**124 documented** · [Catalogue home](../../README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md)
+**129 documented** · [Catalogue home](../../README.md) · [Full index](../../MASTER_PRODUCT_INDEX.md)
 
 | Product | Classification |
 |---|---|
@@ -12,6 +12,7 @@ Automated trading systems written in MQL5: breakout, trend, mean reversion, grid
 | [ATR ZigZag Breakout](atr-zigzag-breakout.md) | Volatility-based swing breakout |
 | [Auction Market Theory](auction-market-theory.md) | Auction market theory |
 | [BB Channel Pro](bb-channel-pro.md) | Bollinger mean reversion |
+| [BB RSI Stop Scalper](bb-rsi-stop-scalper.md) | Bollinger and RSI scalper |
 | [BB Squeeze Trend Breakout](bb-squeeze-trend-breakout.md) | Volatility squeeze breakout |
 | [CCI Extreme Rejection](cci-extreme-rejection.md) | Momentum exhaustion rejection |
 | [Chart Arrow Signal Trader](chart-arrow-signal-trader.md) | Indicator signal execution |
@@ -26,6 +27,7 @@ Automated trading systems written in MQL5: breakout, trend, mean reversion, grid
 | [Delta Stop Scalper](delta-stop-scalper.md) | Spread-adaptive scalper |
 | [Dual Line Grid](dual-line-grid.md) | Trailing line grid |
 | [Dual Line Straddle Daily Target](dual-line-straddle-daily-target.md) | Dual line straddle |
+| [Dynamic Recovery Grid](dynamic-recovery-grid.md) | One-side recovery grid |
 | [EMA Hedged Recovery Basket](ema-hedged-recovery-basket.md) | Hedged recovery basket |
 | [Envelope Stop Breakout](envelope-stop-breakout.md) | Envelope breakout |
 | [Falcon MultiTF Momentum](falcon-multitf-momentum.md) | Multi-timeframe momentum |
@@ -44,6 +46,7 @@ Automated trading systems written in MQL5: breakout, trend, mean reversion, grid
 | [Five-Signal Confluence](five-signal-confluence.md) | Five-signal confluence |
 | [Flip Martingale](flip-martingale.md) | Alternating martingale |
 | [Gap Arbitrage Receiver](gap-arbitrage-receiver.md) | Cross-broker gap trading |
+| [Gold Ceiling Floor Breakout](gold-ceiling-floor-breakout.md) | Swing ceiling and floor breakout |
 | [Gold Cross Strength Ranker](gold-cross-strength-ranker.md) | Relative strength ranking |
 | [Gold EMA Pullback ADX Trend](gold-ema-pullback-adx-trend.md) | Trend pullback with strength filter |
 | [Gold EMA Pullback HTF Trend](gold-ema-pullback-htf-trend.md) | Trend pullback with higher-timeframe filter |
@@ -81,6 +84,7 @@ Automated trading systems written in MQL5: breakout, trend, mean reversion, grid
 | [Order Flow Signal Executor](order-flow-signal-executor.md) | Footprint signal execution |
 | [Perfect Trend Bands](perfect-trend-bands.md) | Trend band confluence |
 | [Pingala Prasthara](pingala-prasthara.md) | Mathematical sequence research |
+| [Pivot Hunter](pivot-hunter.md) | Multi-timeframe pivot breakout |
 | [PR Trend Engine](pr-trend-engine.md) | Trend engine |
 | [Progressive Stop Trend](progressive-stop-trend.md) | Trend bias with progressive stop |
 | [Proportional Straddle Grid](proportional-straddle-grid.md) | Proportional straddle grid |
@@ -103,6 +107,7 @@ Automated trading systems written in MQL5: breakout, trend, mean reversion, grid
 | [RSI Momentum Breakout M1](rsi-momentum-breakout-m1.md) | RSI structure breakout |
 | [Sidus MA Crossover](sidus-ma-crossover.md) | Moving average crossover |
 | [Signal Desk Graded](signal-desk-graded.md) | Graded signal execution |
+| [Smash Multi Confirm](smash-multi-confirm.md) | Multi-indicator confirmation |
 | [SNR Rejection Breakout](snr-rejection-breakout.md) | Support and resistance rejection and breakout |
 | [Stacked Lot Basket](stacked-lot-basket.md) | Multi-ticket basket |
 | [Stacked Lot Reverse Pyramid](stacked-lot-reverse-pyramid.md) | Reversed multi-ticket pyramid |
@@ -135,7 +140,7 @@ Automated trading systems written in MQL5: breakout, trend, mean reversion, grid
 
 **Interested in exploring the actual implementation?**
 
-This repository holds documentation only. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
+This repository holds documentation and [free demo versions](../../demo-ex5/README.md). It does not hold source code. The source-code collection is available to members of the private Discord community. Join the community to access the collection.
 
 **[Join the private Discord community](https://discord.gg/Qrby4Pda3N)** · [xauusdbots.com](https://xauusdbots.com/)
 

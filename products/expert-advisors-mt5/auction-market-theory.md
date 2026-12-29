@@ -4,6 +4,14 @@
 
 Separates balanced from imbalanced conditions, fading failed auctions in balance and following momentum when the market is out of balance.
 
+### Free Demo Download
+
+- **[Download XAUUSDBOTS_Auction_Market_Theory_1.00_DEMO.ex5](https://github.com/xauusdbots-coder/trading-software-catalogue/raw/main/demo-ex5/XAUUSDBOTS_Auction_Market_Theory_1.00_DEMO.ex5)**
+
+This compiled `.ex5` runs on **demo accounts** and in the Strategy Tester only. It will not start on a live account. [How to install it](../../demo-ex5/README.md#how-to-install).
+
+Want the full, editable `.mq5` source code? **[Join the XAUUSD BOTS Discord](https://discord.gg/Qrby4Pda3N)**. Membership unlocks a library of 200+ source codes.
+
 ### Product Overview
 
 Auction Market Theory is an Expert Advisor for MetaTrader 5, classified as **auction market theory**. It belongs to the [MT5 Expert Advisors](README.md) section of the XAUUSD BOTS catalogue.
